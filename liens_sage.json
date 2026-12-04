@@ -17,18 +17,19 @@
 		{"name": "SQL Backup Master","url": "https://www.sqlbackupmaster.com/Content/download/sbm-setup.exe"},
 		{"name": "HeidiSQL","url": "https://www.heidisql.com/downloads/releases/HeidiSQL_12.10_64_Portable.zip"}
 	],
-	"Sage 100 v12.28": [
-	  {"name": "Partie Serveur - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
-    {"name": "Partie Cliente - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
-		{"name": "Sage Superviseur - 4.11","url" : "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.11/SetupSupervisor.exe"},
-	 	{"name": "Entreprise / SCF - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=9Q4rVka3R7Z9C3_iAZBT_g"},
-    {"name": "Comptabilite - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=iMOqx_Kgu4fyOSdJ8X_2hQ"},
-	 	{"name": "Gestion Commerciale - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=hXBxDUfo4n6RMvdYpO4XsA"},
-	 	{"name": "Moyens de Paiement - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=Zus5XlZoXC_YEdMBr3i52g"},
-	 	{"name": "Immobilisations - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=_KlGw0woa3z666l20nOpmg"},
-	 	{"name": "Tresorerie - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=xEEI7R9KD0_dqdhWP-w8zg"}	  	
+	"Sage 100 v12.30": [
+	    {"name": "Partie Serveur - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1230.exe"},
+        {"name": "Partie Cliente - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1230.exe"},
+		{"name": "Sage Superviseur - 4.111","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.111/SetupSupervisor.exe"},
+	 	{"name": "Entreprise / SCF - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1230.exe"},
+        {"name": "Comptabilite - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1228.exe"},
+	 	{"name": "Gestion Commerciale - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1230.exe"},
+	 	{"name": "Moyens de Paiement - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1230.exe"},
+	 	{"name": "Immobilisations - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1230.exe"},
+	 	{"name": "Tresorerie - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1230exe"}	  	
 	],
 	"Sage Objets Métiers": [
+		{"name": "Objets Metiers - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Autre/Objets100c_1230.exe"},
 		{"name": "Objets Metiers - 12.26", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Autre/Objets100c_1226.exe"},
 		{"name": "Objets Metiers - 12.10", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Autre/Objets100c_1210.exe"},
 		{"name": "Objets Metiers - 12.00", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Autre/Objets100c_1200.exe"}
@@ -51,12 +52,14 @@
 		{"name": "ABA v6","url": "http://dl.shriko.fr/public/api/resources/download?hash=TRim1yLwst9JBsK4EcZpCw"}
 	],
 	"Sage Etats Comptables & Fiscaux": [
-		{"name": "Sage Etats Comptables & Fiscaux v19.25","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.20/Ecfi7_1925.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=6R4m4hDc4FDShdK-6eGTCg"},
-		{"name": "Sage Etats Comptables & Fiscaux v19.14","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.10/Ecfi7_1914.exe"},
-		{"name": "Sage Etats Comptables & Fiscaux v19.00","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.00/Ecfi7_1900.exe"}
+		{"name": "Sage ECF v19.30","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.30/Ecfi7_1930.exe"},
+		{"name": "Sage ECF v19.25","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.20/Ecfi7_1925.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=6R4m4hDc4FDShdK-6eGTCg"},
+		{"name": "Sage ECF v19.14","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.10/Ecfi7_1914.exe"},
+		{"name": "Sage ECF v19.00","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/ECF/19.00/Ecfi7_1900.exe"}
 	],
 	"Sage Direct / Sage Serveur": [
 		{"name": "Sage Direct 9.1.0","url" : "https://burdpme.sage.com.dl1.ipercast.net/produits/direcTel/Sagedirect_9.1.0.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=ICwm2hGrxVBF2XeI9xwDaw"},
+		{"name": "Sage Serveur Windows v31.30","url":"https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServWin_3130.exe"},
 		{"name": "Sage Serveur Windows v31.25","url":"https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServWin_3125.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=fxKZjiNU5DHd6T9gXALc5w"},
 		{"name": "Sage Serveur Windows v31.10","url":"https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServWin_3110.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=9sBeVwwyTO4eE5oBIqffPg"},
 		{"name": "Sage Serveur Windows v31","url":"https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServWin_3100.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=bbwgugpmIOsCN6vjKBspBg"},
@@ -140,4 +143,16 @@
 		{"name": "Sage 50 v6.5","url":"https://dl.lech.fr/public/api/resources/download?hash=nF1Lj51GNubWCAGVO863Wg"},
 		{"name": "Sage 50 v6.3","url":"https://dl.lech.fr/public/api/resources/download?hash=lma4kcwNrlXeCbOptYuzHA"}
 	]
+	"Sage 100 v12.28": [
+	  {"name": "Partie Serveur - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
+    {"name": "Partie Cliente - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
+		{"name": "Sage Superviseur - 4.11","url" : "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.11/SetupSupervisor.exe"},
+	 	{"name": "Entreprise / SCF - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=9Q4rVka3R7Z9C3_iAZBT_g"},
+    {"name": "Comptabilite - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=iMOqx_Kgu4fyOSdJ8X_2hQ"},
+	 	{"name": "Gestion Commerciale - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=hXBxDUfo4n6RMvdYpO4XsA"},
+	 	{"name": "Moyens de Paiement - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=Zus5XlZoXC_YEdMBr3i52g"},
+	 	{"name": "Immobilisations - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=_KlGw0woa3z666l20nOpmg"},
+	 	{"name": "Tresorerie - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=xEEI7R9KD0_dqdhWP-w8zg"}	  	
+	],
+	"Sag
 }

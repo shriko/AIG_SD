@@ -142,7 +142,7 @@
 		{"name": "Sage 50 v6.6","url":"https://dl.lech.fr/public/api/resources/download?hash=caJ7q9lmMVnEOiwD6OoQIA"},
 		{"name": "Sage 50 v6.5","url":"https://dl.lech.fr/public/api/resources/download?hash=nF1Lj51GNubWCAGVO863Wg"},
 		{"name": "Sage 50 v6.3","url":"https://dl.lech.fr/public/api/resources/download?hash=lma4kcwNrlXeCbOptYuzHA"}
-	]
+	],
 	"Sage 100 v12.28": [
 	  {"name": "Partie Serveur - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
     {"name": "Partie Cliente - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
@@ -153,5 +153,5 @@
 	 	{"name": "Moyens de Paiement - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=Zus5XlZoXC_YEdMBr3i52g"},
 	 	{"name": "Immobilisations - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=_KlGw0woa3z666l20nOpmg"},
 	 	{"name": "Tresorerie - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=xEEI7R9KD0_dqdhWP-w8zg"}	  	
-	],
+	]
 }

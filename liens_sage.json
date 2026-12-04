@@ -22,11 +22,11 @@
         {"name": "Partie Cliente - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1230.exe"},
 		{"name": "Sage Superviseur - 4.111","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.111/SetupSupervisor.exe"},
 	 	{"name": "Entreprise / SCF - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1230.exe"},
-        {"name": "Comptabilite - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1228.exe"},
-	 	{"name": "Gestion Commerciale - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1230.exe"},
-	 	{"name": "Moyens de Paiement - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1230.exe"},
-	 	{"name": "Immobilisations - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1230.exe"},
-	 	{"name": "Tresorerie - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1230exe"}	  	
+        {"name": "Comptabilite - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1230.exe"},
+	 	{"name": "Gestion Commerciale - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1230.exe"},
+	 	{"name": "Moyens de Paiement - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1230.exe"},
+	 	{"name": "Immobilisations - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1230.exe"},
+	 	{"name": "Tresorerie - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1230.exe"}	  	
 	],
 	"Sage Objets Métiers": [
 		{"name": "Objets Metiers - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Autre/Objets100c_1230.exe"},
@@ -43,7 +43,7 @@
 		{"name": "Jeu d'essai v9","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Paie100/9.00/Logiciel/JeudEssai/sqlserveur/JESQL.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=1ACqkVfjekDb_EeQCexIew"}
 	],
 	"A.B.A. - 3.10": [
-		{"name": "ABA v12","url": "hhttp://dl.shriko.fr/public/api/resources/download?hash=j2x9Oy63FhjelUaNvplwuw"},
+		{"name": "ABA v12","url": "http://dl.shriko.fr/public/api/resources/download?hash=j2x9Oy63FhjelUaNvplwuw"},
 		{"name": "ABA v11","url": "http://dl.shriko.fr/public/api/resources/download?hash=dDDgitbfRvU3tHGBit1e1g"},
 		{"name": "ABA v10","url": "http://dl.shriko.fr/public/api/resources/download?hash=WXOevYcHMWbJ93H8jm2pWw"},
 		{"name": "ABA v9","url": "http://dl.shriko.fr/public/api/resources/download?hash=Cs8ShLBZzbsC-p5B8k6UbA"},
@@ -144,8 +144,8 @@
 		{"name": "Sage 50 v6.3","url":"https://dl.lech.fr/public/api/resources/download?hash=lma4kcwNrlXeCbOptYuzHA"}
 	],
 	"Sage 100 v12.28": [
-	  {"name": "Partie Serveur - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
-    {"name": "Partie Cliente - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1225.exe", "url_secours": "https://dl.lech.fr/public/api/resources/download?hash=aEyi0B14E-Fgcdt9WT23VA"},
+	  {"name": "Partie Serveur - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1225.exe"},
+    {"name": "Partie Cliente - 12.25", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1225.exe"},
 		{"name": "Sage Superviseur - 4.11","url" : "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.11/SetupSupervisor.exe"},
 	 	{"name": "Entreprise / SCF - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=9Q4rVka3R7Z9C3_iAZBT_g"},
     {"name": "Comptabilite - 12.28", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1228.exe", "url_secours": "http://dl.lech.fr/public/api/resources/download?hash=iMOqx_Kgu4fyOSdJ8X_2hQ"},

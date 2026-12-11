@@ -17,13 +17,13 @@
 		{"name": "SQL Backup Master","url": "https://www.sqlbackupmaster.com/Content/download/sbm-setup.exe"},
 		{"name": "HeidiSQL","url": "https://www.heidisql.com/downloads/releases/HeidiSQL_12.10_64_Portable.zip"}
 	],
-	"Sage 100 v12.30": [
+	"Sage 100 v12.31": [
 	    {"name": "Partie Serveur - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServSQL100c_1230.exe"},
         {"name": "Partie Cliente - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/ServCli100c_1230.exe"},
 		{"name": "Sage Superviseur - 4.111","url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Common/Serveurs/Supervisor/4.111/SetupSupervisor.exe"},
-	 	{"name": "Entreprise / SCF - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1230.exe"},
-        {"name": "Comptabilite - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1230.exe"},
-	 	{"name": "Gestion Commerciale - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1230.exe"},
+	 	{"name": "Entreprise / SCF - 12.31", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/ERP/Erp100c_1231.exe"},
+        {"name": "Comptabilite - 12.31", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Compta/Compta100c_1231.exe"},
+	 	{"name": "Gestion Commerciale - 12.31", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Gescom/Gescom100c_1231.exe"},
 	 	{"name": "Moyens de Paiement - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Mdp/Mdp100c_1230.exe"},
 	 	{"name": "Immobilisations - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Immo/Immo100c_1230.exe"},
 	 	{"name": "Tresorerie - 12.30", "url": "https://burdpme.sage.com.dl1.ipercast.net/PME/Sage100c/Treso/Treso100c_1230.exe"}	  	
